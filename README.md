@@ -1,0 +1,2 @@
+# JavaScript
+Code's basic 
